@@ -18,3 +18,6 @@ It contains **5 convolutional layers** and **3 fully connected layers**. Relu is
 The network takes 90 epochs in five or six days to train on two GTX 580 GPUs. SGD with learning rate 0.01, momentum 0.9 and weight decay 0.0005 is used. Learning rate is divided by 10 once the the accuracy plateaus. The leaning rate is descreased 3 times during the training process.
 
 **NOTES**
+
+* The accuracy obtained by AlexNet is **95.8%**
+* AlexNet consists of **8 layers**
