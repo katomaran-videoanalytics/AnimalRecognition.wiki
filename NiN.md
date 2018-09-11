@@ -40,7 +40,7 @@ In traditional CNN architectures, the feature maps of the last convolution layer
 
 **Conclusion**
 
-The paper demonstrated the state-of-the-art classification performances with NIN on CIFAR-10 and CIFAR-100, and reasonable performances on SVHN and MNIST datasets but more importantly gave a new direction to the design of convolution filters.
+The paper demonstrated the state-of-the-art classification performances with NIN on **CIFAR-10** and **CIFAR-100**, and reasonable performances on **SVHN** and **MNIST datasets** but more importantly gave a new direction to the design of convolution filters.
 
 **References:**
 
