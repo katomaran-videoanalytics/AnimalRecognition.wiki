@@ -9,7 +9,7 @@ CNNs use relatively little pre-processing compared to other image classification
 ***
 
 # Design
-A **CNN** consists of an input and an output layer, as well as multiple hidden layers. The hidden layers of a CNN typically consist of** convolutional layers**, **pooling layers**, **fully connected layers** and **normalization layers**.
+A **CNN** consists of an input and an output layer, as well as multiple hidden layers. The hidden layers of a CNN typically consist of**convolutional layers**, **pooling layers**, **fully connected layers** and **normalization layers**.
 
 Description of the process as a convolution in neural networks is by convention. Mathematically it is a cross-correlation rather than a convolution. This only has significance for the indices in the matrix, and thus which weights are placed at which index.
 # Convolutional
