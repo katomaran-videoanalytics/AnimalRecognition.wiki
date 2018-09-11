@@ -1,1 +1,1 @@
-[Machine Learning](https://github.com/buckyroberts/Social-Network/wiki/Macine learning)
+[Machine Learning](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/machine learning)
