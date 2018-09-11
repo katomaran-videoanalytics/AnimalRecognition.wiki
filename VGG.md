@@ -24,3 +24,11 @@ Unfortunately, there are two major drawbacks with VGGNet:
 * Due to its depth and number of fully-connected nodes, VGG is over **533MB** for **VGG16** and **574MB** for **VGG19**. This makes deploying VGG a tiresome task.
 
 We still use VGG in many deep learning image classification problems; however, smaller network architectures are often more desirable (such as SqueezeNet, GoogLeNet, etc.).
+
+**NOTES**
+
+* The accuracy obtained by VGGNet is **96.8%**.
+
+**REFERENCE**
+
+* https://arxiv.org/pdf/1409.1556.pdf
