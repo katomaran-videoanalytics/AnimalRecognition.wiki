@@ -6,4 +6,5 @@
 
 
 **Animal Detection and Recognition**
-[Convolutional neural network](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Method1)
+
+[METHOD 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Method1)
