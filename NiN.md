@@ -4,7 +4,7 @@ The method used here is **NiN (NETWORK IN NETWORK)**
 
 **NiN**
 
-In this post, I explain the Network In Network paper by Min Lin, Qiang Chen, Shuicheng Yan (2013). This paper was quite influential in that it had a new take on convolutional filter design, which inspired the Inception line of deep architectures from Google.
+In this model, I explain the **Network In Network** paper by Min Lin, Qiang Chen, Shuicheng Yan (2013). This paper was quite influential in that it had a new take on convolutional filter design, which inspired the **Inception** line of deep architectures from **Google**.
 
 **The idea of Network In Network**
 
