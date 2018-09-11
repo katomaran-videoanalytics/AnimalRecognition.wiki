@@ -1,1 +1,1 @@
-[Machine Learning](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Installing-and-Configuring-XAMPP)
+[Machine Learning](https://github.com/buckyroberts/Social-Network/wiki/Macine learning)
