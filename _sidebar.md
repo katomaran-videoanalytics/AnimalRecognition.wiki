@@ -1,1 +1,1 @@
-[Machine Learning](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/machine learning)
+[Machine Learning](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki)
