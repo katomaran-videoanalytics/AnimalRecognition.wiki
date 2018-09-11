@@ -1,1 +1,2 @@
-Welcome to the AnimalRecognition wiki!
+## Welcome to the AnimalRecognition wiki!
+More to come soon..
