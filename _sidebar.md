@@ -12,3 +12,5 @@
 [METHOD 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NiN)
 
 [METHOD 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
+
+[METHOD 4](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/GoogleNet)
