@@ -7,4 +7,6 @@
 
 **Animal Detection and Recognition**
 
-[METHOD 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Method1)
+[METHOD 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Alexnet)
+
+[METHOD 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NiN)
