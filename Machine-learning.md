@@ -1,4 +1,10 @@
 ## _Machine learning is a field of computer science that uses statistical techniques to give computer systems the ability to **learn** (e.g., progressively improve performance on a specific task) with data, without being explicitly programmed_.
+“A computer program is said to learn from experience E with
+respect to some class of tasks T and performance measure P , if
+its performance at tasks in T , as measured by P , improves with
+experience E. ”
+
+Tom Mitchell. Machine Learning 1997.
 ***
 
 
