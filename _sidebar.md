@@ -10,3 +10,5 @@
 [METHOD 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Alexnet)
 
 [METHOD 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NiN)
+
+[METHOD 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
