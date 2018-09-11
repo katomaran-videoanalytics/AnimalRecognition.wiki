@@ -42,6 +42,10 @@ In traditional CNN architectures, the feature maps of the last convolution layer
 
 The paper demonstrated the state-of-the-art classification performances with NIN on **CIFAR-10** and **CIFAR-100**, and reasonable performances on **SVHN** and **MNIST datasets** but more importantly gave a new direction to the design of convolution filters.
 
+**NOTES**
+
+The accuracy obtained by **NiN** is **96.0**%.
+
 **References:**
 
 * https://arxiv.org/abs/1312.4400
