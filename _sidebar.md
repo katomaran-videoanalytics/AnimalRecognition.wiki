@@ -15,3 +15,7 @@
 [METHOD 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
 
 [METHOD 4](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/GoogleNet)
+
+**METHOD I USED**
+
+[IMAGE CLASSIFIER](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/IMAGE_CLASSIFIER)
