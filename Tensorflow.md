@@ -5,3 +5,5 @@ TensorFlow™ is an open source software library for high performance numerical 
 **INSTALLATION**
 
 [INSTALLATION OF TENSORFLOW](https://www.tensorflow.org/install/)
+
+[FOR TUTORIALS](https://www.tensorflow.org/tutorials/)
