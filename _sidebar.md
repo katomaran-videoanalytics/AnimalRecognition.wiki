@@ -14,7 +14,7 @@
 
 [METHOD 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
 
-[METHOD 4](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/GoogleNet)
+[METHOD 4](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/INCEPTION)
 
 **METHOD I USED**
 
