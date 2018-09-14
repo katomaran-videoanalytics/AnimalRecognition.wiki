@@ -22,7 +22,7 @@ Place the images into different folder for each class as following:
 
 **Start Retraining Process**
 
-At first, get the latest sample code from git TensorFlow repo. The sample code will be in /tensorflow/tensorflow/examples/image_retraining/retrain.py Retraining also known as Transform Learning train the customized graph based on Inception which is one of the best Google image classifier. It help us training more accuracy classifier with less effort according our input data.
+At first, get the latest sample code from git TensorFlow repo. The sample code will be in `/tensorflow/tensorflow/examples/image_retraining/retrain.py` Retraining also known as Transform Learning train the customized graph based on Inception which is one of the best Google image classifier. It help us training more accuracy classifier with less effort according our input data.
 
 For training, type the following command by invoking python:
 
@@ -57,7 +57,7 @@ After the bottlenecks training is over, the final layer gets trained and you wil
 
 **Test Your Image Classifier**
 
-Go to your work directory and create a file called label_image.py. Type the following lines of code and save it.
+Go to your work directory and create a file called `label_image.py`. Type the following lines of code and save it.
 
        import tensorflow as tf, sys
 
