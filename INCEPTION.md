@@ -22,7 +22,8 @@ evaluation with a computational cost of 5 billion multiply-adds per inference
 and with using less than 25 million parameters. Below is a visualization of the
 model architecture.
 
-![Inception-v3 Architecture](g3doc/inception_v3_architecture.png)
+
+![INCEPTION](https://cloud.google.com/tpu/docs/images/inceptionv3onc--oview.png)
 
 ## Description of Code
 
