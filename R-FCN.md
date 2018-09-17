@@ -32,3 +32,4 @@ R-FCN was initially described in a [NIPS 2016 paper](https://arxiv.org/abs/1605.
 
 * https://medium.com/@jonathan_hui/understanding-region-based-fully-convolutional-networks-r-fcn-for-object-detection-828316f07c99
 
+* https://www.robots.ox.ac.uk/~vgg/rg/papers/dai16nips.pdf
