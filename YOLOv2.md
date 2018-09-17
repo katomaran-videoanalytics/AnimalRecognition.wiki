@@ -31,3 +31,5 @@ The YOLOv2 model trained with the 2007 and 2012 PASCAL VOC dataset has a **78.6%
 * https://arxiv.org/pdf/1612.08242.pdf
 
 * https://arxiv.org/pdf/1506.02640.pdf
+
+* https://medium.com/@jonathan_hui/real-time-object-detection-with-yolo-yolov2-28b1b93e2088
