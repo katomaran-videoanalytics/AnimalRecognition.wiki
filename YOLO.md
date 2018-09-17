@@ -1,5 +1,7 @@
 # INTRODUCTION
 
+**YOU ONLY LOOK ONCE**
+
 The YOLO model (J. Redmon et al., 2016)) directly predicts bounding boxes and class probabilities with a single network in a single evaluation. The simplicity of the YOLO model allows real-time predictions.
 
 Initially, the model takes an image as input. It divides it into an SxS grid. Each cell of this grid predicts B bounding boxes with a confidence score. This confidence is simply the probability to detect the object multiply by the IoU between the predicted and the ground truth boxes.
@@ -16,3 +18,15 @@ The YOLO model however predicts a high number of bounding boxes. Thus there are 
 ![COMP](https://cdn-images-1.medium.com/max/800/1*bBVa18sgJ2_L9Azxngibbw.png)
 
 The YOLO model has a 63.7% mAP score over the 2007 PASCAL VOC dataset and a **57.9% mAP** score over the 2012 PASCAL VOC dataset. The Fast YOLO model has lower scores but they have both real time performances.
+
+|          MODEL    |        mAP       | FPS             | REAL TIME SPEED   |
+|-------------------|:-------------------:|:---------------------:|:-----:|
+|FAST YOLO | 52.7%  | 155         | YES|
+|YOLO | 63.4%  | 45           | YES |
+
+
+The limitation of YOLO algorithm is that it struggles with small objects within the image, for example it might have difficulties in detecting a flock of birds. This is due to the spatial constraints of the algorithm.
+
+**REFERENCE**
+* https://pjreddie.com/darknet/yolo/
+* https://hackernoon.com/understanding-yolo-f5a74bbc7967
