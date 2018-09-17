@@ -13,3 +13,8 @@ Similar to Fast R-CNN, the image is provided as an input to a convolutional netw
 ![COMP](https://cdn-images-1.medium.com/max/800/1*4gGddZpKeNIPBoVxYECd5w.png)
 
 From the above graph, you can see that Faster R-CNN is much **faster** than it’s predecessors. Therefore, it can even be used for real-time object detection.
+
+**REFERENCE**
+* https://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf
+
+* https://ieeexplore.ieee.org/document/7485869/
