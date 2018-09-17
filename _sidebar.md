@@ -20,5 +20,28 @@
 
 [IMAGE CLASSIFIER](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/IMAGE_CLASSIFIER)
 
-[OBJECT DETECTION](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MODELS-USED-FOR-OBJECT-DETECTION)
+**METHODS USED FOR OBJECT-DETECTION**
+
+[R-CNN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/R-CNN)
+
+[FAST R-CNN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/FAST-R-CNN)
+
+[FASTER R-CNN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/FASTER-R-CNN)
+
+[R-FCN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/R-FCN)
+
+
+[YOLO](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/YOLO)
+
+[SSD](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/SSD)
+
+[YOLOv2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/YOLOv2)
+
+[NASNET](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NASNET)
+
+
+[MASK R-CNN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MASK-R-CNN)
+
+
+[TABLES](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MODELS-USED-FOR-OBJECT-DETECTION)
 
