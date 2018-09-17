@@ -1,6 +1,6 @@
 # INTRODUCTION
 
-The YOLOv2 model is focused on improving accuracy while still being a fast detector. Batch normalization is added to prevent overfitting without using dropout. Higher resolution images are accepted as input: the YOLO model uses 448x448 images while the YOLOv2 uses 608x608 images, thus enabling the detection of potentially smaller objects.
+The **YOLOv2** model is focused on improving accuracy while still being a fast detector. Batch normalization is added to prevent overfitting without using dropout. Higher resolution images are accepted as input: the **YOLO** model uses **448x448** images while the **YOLOv2** uses **608x608** images, thus enabling the detection of potentially smaller objects.
 
 The final fully-connected layer of the YOLO model predicting the coordinates of the bounding boxes has been removed to use anchor boxes in the same way as Faster R-CNN. The input image is reduced to a grid of cells, each one containing 5 anchor boxes. YOLOv2 uses 19*19*5=1805 anchor boxes by image instead of 98 boxes for the YOLO model. YOLOv2 predicts correction of the anchor box relative to the location of the grid cell (the range is between 0 and 1) and selects the boxes according to their confidence as the SSD model. The dimensions of the anchor boxes has been fixed using k-means on the training set of bounding boxes.
 
@@ -15,7 +15,7 @@ SSD is a strong competitor for YOLO which at one point demonstrates higher accur
 
 * Add batch normalization in convolution layers. 
 
-* This removes the need for dropouts and pushes mAP up 2%.
+* This removes the need for dropouts and pushes mAP up **2%**.
 
 **High-resolution classifier**
 
