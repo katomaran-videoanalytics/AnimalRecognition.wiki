@@ -9,3 +9,27 @@
 |    YOLO v2   	|      78.6%      	|        X        	|        X        	|   21.6%   	|     X     	|       YES       	|
 |    NASNET    	|        X        	|        X        	|        X        	|     X     	|     X     	|        NO       	|
 |  MASK R-CNN  	|        X        	|        X        	|        X        	|     X     	|   39.8%   	|        NO       	|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
