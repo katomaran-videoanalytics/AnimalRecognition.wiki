@@ -19,3 +19,6 @@
 **METHOD I USED**
 
 [IMAGE CLASSIFIER](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/IMAGE_CLASSIFIER)
+
+[OBJECT DETECTION](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MODELS-USED-FOR-OBJECT-DETECTION)
+
