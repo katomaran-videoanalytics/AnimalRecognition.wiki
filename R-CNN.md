@@ -20,9 +20,9 @@ These 2000 candidate region proposals are warped into a square and fed into a co
 ![R-CNN2](https://cdn-images-1.medium.com/max/800/1*NX5yYTi-eQjP0pMWs3UbUg.png)
 
 **Problems with R-CNN**
-* It still takes a huge amount of time to train the network as you would have to classify 2000 region proposals per image.
-* It cannot be implemented real time as it takes around 47 seconds for each test image.
-* The selective search algorithm is a fixed algorithm. Therefore, no learning is happening at that stage. This could lead to the generation of bad candidate region proposals.
+* It still takes a **huge amount of time** to train the network as you would have to classify 2000 region proposals per image.
+* It cannot be implemented real time as it takes around **47 seconds** for each test image.
+* The selective search algorithm is a **fixed algorithm**. Therefore, no learning is happening at that stage. This could lead to the generation of bad candidate region proposals.
 
 **REFERENCE:**
 
