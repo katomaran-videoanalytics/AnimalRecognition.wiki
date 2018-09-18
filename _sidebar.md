@@ -43,5 +43,5 @@
 [MASK R-CNN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MASK-R-CNN)
 
 
-[TABLES](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/MODELS-USED-FOR-OBJECT-DETECTION)
+[CONCLUSION](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/OVERVIEW-OF-mAP-SCORE)
 
