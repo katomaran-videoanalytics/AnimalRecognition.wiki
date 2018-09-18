@@ -8,13 +8,13 @@
 
 **Animal Detection and Recognition**
 
-[METHOD 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Alexnet)
+[ALEXNET](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Alexnet)
 
-[METHOD 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NiN)
+[NiN](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NiN)
 
-[METHOD 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
+[VGG](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/VGG)
 
-[METHOD 4](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/INCEPTION)
+[INCEPTION](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/INCEPTION)
 
 **METHOD I USED**
 
