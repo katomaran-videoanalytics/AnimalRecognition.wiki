@@ -24,3 +24,4 @@ The Mask R-CNN have reached **mAP scores of **62.3%**** for an **IoU = 0.5**, **
 **REFERENCE**
 * https://arxiv.org/pdf/1703.06870.pdf
 
+* https://towardsdatascience.com/building-a-custom-mask-rcnn-model-with-tensorflow-object-detection-952f5b0c7ab4
