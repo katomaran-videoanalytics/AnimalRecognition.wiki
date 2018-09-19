@@ -16,6 +16,11 @@
 
 [INCEPTION](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/INCEPTION)
 
+**MODEL TESTING**
+
+[EXPERIMENT 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-1)
+
+
 **METHOD I USED**
 
 [IMAGE CLASSIFIER](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/IMAGE_CLASSIFIER)
