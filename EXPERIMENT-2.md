@@ -10,7 +10,8 @@
 
 **CLASSES:** It consists of **MONKEY, LIZARDS, FROG AND SNAKE**
 
-**URL for data:**
+**URL for data:** https://drive.google.com/open?id=1Qvi2mDrZmCRnM6JAmx0xVtcOy29dE-Lm
+
 
 ## EXPERIMENT 2
 
