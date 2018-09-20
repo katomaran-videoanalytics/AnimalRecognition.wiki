@@ -1,12 +1,18 @@
 # MODEL TESTING PROCESS
 
+**Author Name:** SATHEES S
+
 **Folder Name:** DOGS_CATS_DATASET
 
 **Date of creation:** 18/09/2018
 
-**Dataset name:** DOGS AND CATS
+**Dataset name:** DOGS AND CATS (**40 images** are randomly taken from dataset)
 
 **URL for data:** https://drive.google.com/drive/folders/1L6OE0B4DUgU5uv0s19QlGYEhixSf0-ZP?usp=sharing
+
+## EXPERIMENT 1
+
+**Testing the prediction value of model**, so we randomly taking an set of **40  Images** and tested with our model and the prediction value of each image is noted.
 
 ## RESULTS FOR EXPERIMENT 1
 
