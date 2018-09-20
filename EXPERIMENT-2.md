@@ -27,7 +27,10 @@
 
 **MODEL USED: IMAGE CLASSIFIER USING INCEPTION V3**
 
-![IMAGE](https://github.com/katomaran-videoanalytics/AnimalRecognition/blob/master/dog%26cat.png)
+![IMAGE](https://github.com/katomaran-videoanalytics/AnimalRecognition/blob/master/MSLF1.png)
+
+![IMAGE](https://github.com/katomaran-videoanalytics/AnimalRecognition/blob/master/MSLF2.png)
+
 
 **TOTAL NUMBER OF IMAGES: 50** 
 
