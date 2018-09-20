@@ -6,23 +6,31 @@
 
 **Date of creation:** 19/09/2018
 
-**Dataset name:** DOGS AND (**40 images** are randomly taken from dataset)
+**Dataset name:** ANIMAL DATASET(It consists of totally **50 Images** of different classes.)
 
-**URL for data:** https://drive.google.com/drive/folders/1L6OE0B4DUgU5uv0s19QlGYEhixSf0-ZP?usp=sharing
+**CLASSES:** It consists of **MONKEY, LIZARDS, FROG AND SNAKE**
 
-## EXPERIMENT 1
+**URL for data:**
 
-**Testing the prediction value of model**, so we randomly taking an set of **40  Images** and tested with our model and the prediction value of each image is noted.
+## EXPERIMENT 2
 
-## RESULTS FOR EXPERIMENT 1
+**Testing the prediction value of model**
+ 
+* So we randomly taking an set of **50 Images** of Monkey, Lizards, Frog and Snake. 
+
+* And tested with our model. 
+
+* The prediction value of each image is noted.
+
+## RESULTS FOR EXPERIMENT 2
 
 **MODEL USED: IMAGE CLASSIFIER USING INCEPTION V3**
 
 ![IMAGE](https://github.com/katomaran-videoanalytics/AnimalRecognition/blob/master/dog%26cat.png)
 
-**TOTAL NUMBER OF IMAGES: 40** 
+**TOTAL NUMBER OF IMAGES: 50** 
 
-**TOTAL NUMBER OF CORRECTLY PREDICTED IMAGES: 40**
+**TOTAL NUMBER OF CORRECTLY PREDICTED IMAGES: 50**
 
 **ACCURACY OBTAINED: 100%**
 
