@@ -22,7 +22,7 @@
 
 [EXPERIMENT 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-2)
 
-
+[EXPERIMENT 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-3)
 
 **METHOD I USED**
 
