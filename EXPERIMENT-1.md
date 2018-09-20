@@ -12,7 +12,13 @@
 
 ## EXPERIMENT 1
 
-**Testing the prediction value of model**, so we randomly taking an set of **40  Images** and tested with our model and the prediction value of each image is noted.
+**Testing the prediction value of model** 
+
+* So we randomly taking an set of **40  Images** 
+
+* And tested with our model.
+
+* The prediction value of each image is noted.
 
 ## RESULTS FOR EXPERIMENT 1
 
