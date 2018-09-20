@@ -20,6 +20,9 @@
 
 [EXPERIMENT 1](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-1)
 
+[EXPERIMENT 2](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-2)
+
+
 
 **METHOD I USED**
 
