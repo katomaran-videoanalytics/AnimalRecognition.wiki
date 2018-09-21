@@ -24,6 +24,10 @@
 
 [EXPERIMENT 3](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/EXPERIMENT-3)
 
+[NOTES](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/NOTES)
+
+
+
 **METHOD I USED**
 
 [IMAGE CLASSIFIER](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/IMAGE_CLASSIFIER)
